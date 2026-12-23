@@ -6,6 +6,8 @@ I hold multiple master's degrees, but I concluded that embarking on a PhD in the
 
 The emergence of advanced AI research tools has made it possible for me to pursue these interests using my own computing resources rather than relying on institutional research infrastructure. I use AI extensively in exploring conjectures, developing arguments, examining the literature, preparing manuscripts and testing and formalising results. I aim to make the roles of human and AI contributions clear in each work, distinguish established results from conjectures, and provide reproducible evidence wherever available. The preprints are works of independent research, not institutional endorsements or substitutes for peer review. I welcome mathematical scrutiny, corrections and further development of the ideas.
 
+I prefer to let the research output speak for itself. My motivation is to advance the fields that interest me by exploring questions I have long wanted to understand, and to contribute results that others can examine, build upon and put to use.
+
 **Research portfolio note — 23 December 2026**
 
 I post unrefereed preprints to establish a timestamped public record of findings in rapidly advancing areas of mathematics. The initial priority was timely dissemination; detailed documentation of author contributions was not prioritised.
