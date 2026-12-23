@@ -2,6 +2,8 @@
 
 I pursue mathematical research independently, without an institutional research affiliation. My interests span number theory, geometry, tensor methods, mathematical physics and inverse problems. The unifying theme of this portfolio is the investigation of exact identities, structural rigidity and sharp recovery or complexity bounds, often inspired by recent developments in arithmetic tensor geometry.
 
+I also have a longstanding interest in continental philosophy, particularly Heideggerian phenomenology, which offers an intellectually enriching counterbalance to my more analytical pursuits.
+
 In my final year of high school, I ranked first overall among students across all schools in my education system and was also the highest scorer in both mathematics and physics.
 
 I hold multiple master's degrees, but I concluded that embarking on a PhD in the rapidly changing landscape of AI would not be a worthwhile use of my time. Research is an independent intellectual pursuit for me; I earn my living in an entirely different professional field.
