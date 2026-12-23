@@ -2,6 +2,8 @@
 
 I pursue mathematical research independently, without an institutional research affiliation. My interests span number theory, geometry, tensor methods, mathematical physics and inverse problems. The unifying theme of this portfolio is the investigation of exact identities, structural rigidity and sharp recovery or complexity bounds, often inspired by recent developments in arithmetic tensor geometry.
 
+In my final year of high school, I ranked first overall among students across all schools in my education system and was also the highest scorer in both mathematics and physics.
+
 I hold multiple master's degrees, but I concluded that embarking on a PhD in the rapidly changing landscape of AI would not be a worthwhile use of my time. Research is an independent intellectual pursuit for me; I earn my living in an entirely different professional field.
 
 The emergence of advanced AI research tools has made it possible for me to pursue these interests using my own computing resources rather than relying on institutional research infrastructure. I use AI extensively in exploring conjectures, developing arguments, examining the literature, preparing manuscripts and testing and formalising results. I aim to make the roles of human and AI contributions clear in each work, distinguish established results from conjectures, and provide reproducible evidence wherever available. The preprints are works of independent research, not institutional endorsements or substitutes for peer review. I welcome mathematical scrutiny, corrections and further development of the ideas.
