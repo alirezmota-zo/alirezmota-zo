@@ -19,3 +19,5 @@ I post unrefereed preprints to establish a timestamped public record of findings
 I am also uncertain how, or whether, traditional refereeing methods can remain sustainable in the face of the pace and scale of AI-assisted research. This is another reason I favour open, timestamped dissemination, while recognising the importance of independent critical scrutiny and verification.
 
 I expect to deposit selected preprints on Zenodo or arXiv in the future, once expectations and submission criteria for AI-assisted research become clearer and more settled, given how recently these have been evolving.
+
+Journal editors interested in publishing any of my papers are welcome to contact me.
