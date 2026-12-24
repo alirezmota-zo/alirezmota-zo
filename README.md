@@ -14,7 +14,7 @@ I prefer to let the research output speak for itself. My motivation is to advanc
 
 **Research portfolio note — 23 December 2026**
 
-I post unrefereed preprints to establish a timestamped public record of findings in rapidly advancing areas of mathematics. The initial priority was timely dissemination; detailed documentation of author contributions was not prioritised.
+I post unrefereed preprints to establish a timestamped public record of findings in rapidly advancing areas of mathematics. Some working papers are being released at an accelerated pace because AI systems are becoming increasingly capable of generating mathematical results independently. I want to preserve a clear record of human problem selection, direction and intellectual engagement, as well as AI contributions, before such attribution becomes increasingly difficult to trace. The initial priority was timely dissemination; detailed documentation of author contributions was not prioritised. These remain working preprints, open to revision and independent scrutiny.
 
 I am also uncertain how, or whether, traditional refereeing methods can remain sustainable in the face of the pace and scale of AI-assisted research. This is another reason I favour open, timestamped dissemination, while recognising the importance of independent critical scrutiny and verification.
 
