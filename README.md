@@ -26,3 +26,5 @@ I expect to deposit selected preprints on Zenodo or arXiv in the future, once ex
 - ORCID: [0009-0002-7640-125X](https://orcid.org/0009-0002-7640-125X)
 
 Journal editors interested in publishing any of my papers are welcome to contact me.
+
+As an independent researcher, I would also greatly appreciate hearing from researchers eligible to [endorse submissions to arXiv](https://info.arxiv.org/help/endorsement.html) who would be willing to examine my work and consider endorsing me in an appropriate subject area.
