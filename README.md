@@ -20,4 +20,9 @@ I am also uncertain how, or whether, traditional refereeing methods can remain s
 
 I expect to deposit selected preprints on Zenodo or arXiv in the future, once expectations and submission criteria for AI-assisted research become clearer and more settled, given how recently these have been evolving.
 
+## Research contact
+
+- Email: [armotresearch@gmail.com](mailto:armotresearch@gmail.com)
+- ORCID: [0009-0002-7640-125X](https://orcid.org/0009-0002-7640-125X)
+
 Journal editors interested in publishing any of my papers are welcome to contact me.
