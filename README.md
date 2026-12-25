@@ -1,6 +1,6 @@
 # Ali Reza Motavalli | Independent research
 
-I pursue mathematics independently, without an institutional affiliation, across number theory, geometry, tensor methods, quantum information, mathematical physics and inverse problems. My work centres on exact identities, structural rigidity and sharp recovery or complexity bounds, often inspired by arithmetic tensor geometry. I also have a longstanding interest in continental philosophy, especially Heideggerian phenomenology, as a counterbalance to analytical pursuits.
+I pursue mathematics independently, without an institutional affiliation, across number theory, geometry, tensor methods, quantum information, mathematical physics and inverse problems. My work centres on exact identities, structural rigidity and sharp recovery or complexity bounds, now more often inspired by arithmetic tensor geometry. I also have a longstanding interest in continental philosophy, especially Heideggerian phenomenology, as a counterbalance to analytical pursuits.
 
 I ranked first overall in my final year of high school across all schools in my education system, including the highest scores in mathematics and physics. I hold multiple master's degrees but decided against pursuing a PhD in the rapidly evolving AI landscape. I earn my living in a different professional field; research is an independent intellectual pursuit.
 
