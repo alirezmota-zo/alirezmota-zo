@@ -1,30 +1,26 @@
 # Ali Reza Motavalli | Independent research
 
-I pursue mathematical research independently, without an institutional research affiliation. My interests span number theory, geometry, tensor methods, mathematical physics and inverse problems. The unifying theme of this portfolio is the investigation of exact identities, structural rigidity and sharp recovery or complexity bounds, often inspired by recent developments in arithmetic tensor geometry.
+I pursue mathematics independently, without an institutional affiliation, across number theory, geometry, tensor methods, quantum information, mathematical physics and inverse problems. My work centres on exact identities, structural rigidity and sharp recovery or complexity bounds, often inspired by arithmetic tensor geometry. I also have a longstanding interest in continental philosophy, especially Heideggerian phenomenology, as a counterbalance to analytical pursuits.
 
-I also have a longstanding interest in continental philosophy, particularly Heideggerian phenomenology, which offers an intellectually enriching counterbalance to my more analytical pursuits.
+I ranked first overall in my final year of high school across all schools in my education system, including the highest scores in mathematics and physics. I hold multiple master's degrees but decided against pursuing a PhD in the rapidly evolving AI landscape. I earn my living in a different professional field; research is an independent intellectual pursuit.
 
-In my final year of high school, I ranked first overall among students across all schools in my education system and was also the highest scorer in both mathematics and physics.
+Advanced AI enables me to investigate questions using my own computing resources rather than institutional infrastructure. I contribute to problem selection, critical interrogation and the direction of solution strategies, with extensive AI assistance in mathematical development, literature research, computation, formalisation, drafting and critique. I prefer to let the research speak for itself: my aim is to advance fields that interest me by exploring longstanding questions. I welcome scrutiny, corrections and extensions others can build upon.
 
-I hold multiple master's degrees, but I concluded that embarking on a PhD in the rapidly changing landscape of AI would not be a worthwhile use of my time. Research is an independent intellectual pursuit for me; I earn my living in an entirely different professional field.
+## Research approach: a tip for researchers
 
-The emergence of advanced AI research tools has made it possible for me to pursue these interests using my own computing resources rather than relying on institutional research infrastructure. I use AI extensively in exploring conjectures, developing arguments, examining the literature, preparing manuscripts and testing and formalising results. I aim to make the roles of human and AI contributions clear in each work, distinguish established results from conjectures, and provide reproducible evidence wherever available. The preprints are works of independent research, not institutional endorsements or substitutes for peer review. I welcome mathematical scrutiny, corrections and further development of the ideas.
+Look for the structure behind a difficult problem before committing to a computational search. Symmetries and invariants can expose hidden equivalences; duality can turn a universal construction problem into the search for a single obstruction or certificate. Examine extremal configurations, degeneracies and exact equality cases, then use perturbations and adversarial counterexamples to probe the limits of an argument. Connect arithmetic, geometric and analytic formulations where they offer complementary information. Use numerical experiments to guide conjectures, exact symbolic checks and formal verification (such as Lean) to test proofs, and independent AI critique to challenge assumptions. Distinguish these checks from independent human peer review.
 
-I prefer to let the research output speak for itself. My motivation is to advance the fields that interest me by exploring questions I have long wanted to understand, and to contribute results that others can examine, build upon and put to use.
+## Preprints and dissemination
 
-**Research portfolio note — 23 December 2026**
+I release working, unrefereed preprints openly to timestamp findings in rapidly advancing fields and preserve a record of human intellectual engagement and AI contributions as AI becomes increasingly capable of independent mathematical discovery. Timely dissemination initially took precedence over detailed contribution documentation; I aim to make these roles explicit in each work, distinguish results from conjectures and provide reproducible evidence wherever possible.
 
-I post unrefereed preprints to establish a timestamped public record of findings in rapidly advancing areas of mathematics. Some working papers are being released at an accelerated pace because AI systems are becoming increasingly capable of generating mathematical results independently. I want to preserve a clear record of human problem selection, direction and intellectual engagement, as well as AI contributions, before such attribution becomes increasingly difficult to trace. The initial priority was timely dissemination; detailed documentation of author contributions was not prioritised. These remain working preprints, open to revision and independent scrutiny.
+I question how traditional refereeing can remain sustainable at the pace of AI-assisted research, while recognising the importance of independent critical scrutiny. These preprints remain open to revision and do not imply institutional endorsement or replace peer review. I expect to deposit selected papers on Zenodo or arXiv as their recently evolving AI-assistance criteria become clearer.
 
-I am also uncertain how, or whether, traditional refereeing methods can remain sustainable in the face of the pace and scale of AI-assisted research. This is another reason I favour open, timestamped dissemination, while recognising the importance of independent critical scrutiny and verification.
+**[Research portfolio and preprints](https://alirezmota-zo.github.io/)**
 
-I expect to deposit selected preprints on Zenodo or arXiv in the future, once expectations and submission criteria for AI-assisted research become clearer and more settled, given how recently these have been evolving.
-
-## Research contact
+## Contact
 
 - Email: [armotresearch@gmail.com](mailto:armotresearch@gmail.com)
 - ORCID: [0009-0002-7640-125X](https://orcid.org/0009-0002-7640-125X)
 
-Journal editors interested in publishing any of my papers are welcome to contact me.
-
-As an independent researcher, I would also greatly appreciate hearing from researchers eligible to [endorse submissions to arXiv](https://info.arxiv.org/help/endorsement.html) who would be willing to examine my work and consider endorsing me in an appropriate subject area.
+Journal editors interested in publishing a paper are welcome to contact me. I would also greatly appreciate hearing from researchers eligible to [endorse arXiv submissions](https://info.arxiv.org/help/endorsement.html) who would be willing to examine my work and consider endorsing me in an appropriate subject area.
