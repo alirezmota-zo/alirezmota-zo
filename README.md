@@ -6,7 +6,7 @@ I ranked first overall in my final year of high school across all schools in my 
 
 Advanced AI enables me to investigate questions using my own computing resources rather than institutional infrastructure. I contribute to problem selection, critical interrogation and the direction of solution strategies, with extensive AI assistance in mathematical development, literature research, computation, formalisation, drafting and critique. I prefer to let the research speak for itself: my aim is to advance fields that interest me by exploring longstanding questions. I welcome scrutiny, corrections and extensions others can build upon.
 
-## Research approach: a tip for researchers
+## Research approach: a tip for solo researchers
 
 Look for the structure behind a difficult problem before committing to a computational search. Symmetries and invariants can expose hidden equivalences; duality can turn a universal construction problem into the search for a single obstruction or certificate. Examine extremal configurations, degeneracies and exact equality cases, then use perturbations and adversarial counterexamples to probe the limits of an argument. Connect arithmetic, geometric and analytic formulations where they offer complementary information. Use numerical experiments to guide conjectures, exact symbolic checks and formal verification (such as Lean) to test proofs, and independent AI critique to challenge assumptions. Distinguish these checks from independent human peer review.
 
